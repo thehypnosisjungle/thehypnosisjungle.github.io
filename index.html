@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Hypnosis Jungle</title>
+<meta name="description" content="The Hypnosis Jungle: safe, playful, SFW recreational hypnosis. Guided, interactive trances for relaxation, imagination, transformation and self-discovery.">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="canonical" href="https://thehypnosisjungle.github.io/">
+<meta property="og:title" content="The Hypnosis Jungle">
+<meta property="og:description" content="A safe, playful space where primitive fantasy meets recreational hypnosis.">
+<meta property="og:url" content="https://thehypnosisjungle.github.io/">
+<meta property="og:image" content="https://thehypnosisjungle.github.io/img/og-banner.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, golden, inviting; calm confidence, never a hard sell
+   IDEA: the channel's own golden-hour jungle: sunlit canopy, temple door, spiral
+   PICTURE: Ryan's banner scene full-bleed; panels as path tiles and section images
+   COLOUR and TYPE: dark olive forest, antique gold, moss green; Cinzel capitals (gold HYPNOSIS, moss JUNGLE) + Nunito Sans
+   LAYOUT: sticky nav, full-bleed hero, path tiles over library, image+text sections, waterfall safety band */
+:root{color-scheme:light dark;
+  --bg:light-dark(#efeee0,#11180c);--ink:light-dark(#14281b,#ece9da);--soft:light-dark(#4f6152,#b3bfa9);
+  --card:light-dark(#ffffff,#19240f);--line:light-dark(#d9d8c0,#2f3d20);
+  --goldink:light-dark(#7d5a18,#d9b56a);--leather:light-dark(#6b3f22,#c98f5e);
+  --forest:#18230f;--forest2:#10170a;--gold:#d9b56a;--gold2:#eedba6;--moss:#8fb05a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,46px);margin-bottom:12px}
+h3{font-size:19px;letter-spacing:.01em}
+p{margin:0 0 14px;max-width:66ch}
+a{color:var(--goldink)}
+.band{padding:clamp(44px,6vw,92px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.lede{font-size:17px;color:var(--soft)}
+.goldtext{background:linear-gradient(180deg,#f6e7b8 0%,#d9b56a 55%,#a67a30 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+/* nav */
+.nav{position:sticky;top:0;z-index:5;background:rgba(16,23,10,.94);backdrop-filter:blur(6px);color:#ece9da;border-bottom:1px solid rgba(217,181,106,.25)}
+.nav .wrap{display:flex;align-items:center;gap:16px;padding:8px max(5vw,16px);flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 19px/1 Cinzel,Georgia,serif;margin-right:auto}
+.brand img{width:38px;height:38px;flex:none}
+.links{display:flex;gap:2px;flex-wrap:wrap}
+.links a{color:#e3dcc0;text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:700;font-size:15px}
+.links a:hover,.links a:focus-visible{background:rgba(217,181,106,.14);color:var(--gold2)}
+/* hero */
+.hero{position:relative;min-height:clamp(520px,78vh,760px);display:flex;align-items:center;background:var(--forest2);overflow:hidden;color:#f5efd8}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:68% 30%;animation:drift 30s ease-in-out infinite alternate}
+@keyframes drift{from{transform:scale(1)}to{transform:scale(1.06)}}
+@media(prefers-reduced-motion:reduce){.hero-img{animation:none}html{scroll-behavior:auto}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,23,10,.92) 0%,rgba(16,23,10,.72) 34%,rgba(16,23,10,.15) 62%,rgba(16,23,10,0) 80%),linear-gradient(0deg,rgba(16,23,10,.7),rgba(16,23,10,0) 30%)}
+.hero-text{position:relative;z-index:2;padding:48px max(5vw,16px);max-width:640px}
+.hero-emblem{width:clamp(96px,11vw,132px);height:auto;margin-bottom:14px;filter:drop-shadow(0 4px 14px rgba(0,0,0,.5))}
+.hero h1{display:flex;flex-direction:column;line-height:.95;filter:drop-shadow(0 3px 10px rgba(0,0,0,.6))}
+.t-the{font-size:clamp(20px,2.4vw,28px);color:var(--gold);letter-spacing:.12em}
+.t-hyp{font-size:clamp(44px,7vw,86px);font-weight:800;letter-spacing:.02em}
+.t-jun{font-size:clamp(28px,4.2vw,50px);color:var(--moss);letter-spacing:.42em;margin-top:6px;display:flex;align-items:center;gap:.25em}
+.t-jun svg{width:.9em;height:.9em;flex:none;letter-spacing:0}
+.motto{font:700 clamp(14px,1.5vw,16px)/1.4 "Nunito Sans",sans-serif;letter-spacing:.08em;color:var(--gold2)!important;margin-top:20px!important}
+.hero p{margin:18px 0 0;font-size:clamp(17px,1.9vw,20px);color:#ece4c6;max-width:34ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;font-weight:800;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:16px;font-family:inherit}
+.btn.gold{background:linear-gradient(180deg,#ecd49a,#c99a48);color:#22180a}
+.btn.gold:hover{background:linear-gradient(180deg,#f4e2b6,#d9ad5c)}
+.btn.ghost{border-color:rgba(217,181,106,.7);color:#f5efd8;background:rgba(16,23,10,.35)}
+.btn.ghost:hover{background:rgba(217,181,106,.15)}
+.btn:focus-visible,.tile:focus-visible,.chip:focus-visible,input:focus-visible,.links a:focus-visible,.watch:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+/* pillars */
+.pillars{background:linear-gradient(#2a3a17,#1d2a10);color:#ece9da;padding:22px max(5vw,16px);border-block:1px solid rgba(217,181,106,.25)}
+.pillars ul{list-style:none;margin:0 auto;padding:0;max-width:1180px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.pillars li{display:flex;align-items:center;justify-content:center;gap:12px;font:800 14.5px/1.25 "Nunito Sans",sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--gold2)}
+.pillars svg{width:34px;height:34px;flex:none;stroke:var(--gold);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+/* library */
+.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:20px 0 16px}
+.chip{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:700 15px "Nunito Sans",sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:light-dark(#18230f,#d9b56a);border-color:light-dark(#18230f,#d9b56a);color:light-dark(#eedba6,#1a1408)}
+.search{margin-left:auto;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:16px "Nunito Sans",sans-serif;width:min(280px,100%)}
+.paths{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-bottom:28px}
+.tile{position:relative;aspect-ratio:4/5;border-radius:14px;overflow:hidden;border:0;padding:0;cursor:pointer;background:var(--forest);box-shadow:0 0 0 2px transparent}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.tile:hover img{transform:scale(1.05)}
+.tile span{position:absolute;inset:auto 0 0;padding:28px 10px 10px;background:linear-gradient(0deg,rgba(16,23,10,.95),rgba(16,23,10,0));color:#fff;font:800 15px/1.2 "Nunito Sans",sans-serif;text-align:left}
+.tile small{display:block;font-weight:600;color:var(--gold2);font-size:12.5px;margin-top:2px}
+.tile[aria-pressed=true]{box-shadow:0 0 0 3px var(--gold)}
+.tile[aria-pressed=true] span{color:var(--gold2)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.meta{font-size:13px;color:var(--goldink);font-weight:800}
+.card p{color:var(--soft);font-size:15.5px;margin:0;flex:1}
+.card footer{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:6px;flex-wrap:wrap}
+.watch{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:light-dark(#18230f,#d9b56a);color:light-dark(#eedba6,#1a1408);font-weight:800;text-decoration:none}
+.watch:hover{background:light-dark(#2a3a17,#ecd49a)}
+.soon{font-size:14px;font-weight:700;color:var(--soft);border:1.5px dashed var(--line);border-radius:999px;padding:8px 14px}
+.len{font-size:13px;color:var(--soft);white-space:nowrap}
+.empty{padding:30px;text-align:center;color:var(--soft);border:1.5px dashed var(--line);border-radius:16px;display:none}
+/* guide */
+.guide{background:var(--card);border-block:1px solid var(--line)}
+.split{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:clamp(24px,4vw,56px);align-items:center}
+.photo{border-radius:18px;overflow:hidden;aspect-ratio:4/5;background:var(--forest)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.steps{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 28px;counter-reset:s}
+.steps li{counter-increment:s}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:light-dark(#18230f,transparent);border:2px solid var(--gold);color:var(--gold);font:800 20px Cinzel,serif;margin-bottom:10px}
+.steps p{color:var(--soft);font-size:15.5px;margin:6px 0 0}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:40px}
+.facts div{border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.facts p{color:var(--soft);font-size:15.5px;margin:6px 0 0}
+/* safety */
+.safety{position:relative;color:#ece9da;background:var(--forest2) url(img/falls.jpg) center/cover}
+.safety::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(16,23,10,.88),rgba(16,23,10,.93))}
+.safety .wrap{position:relative}
+.safety h2{color:var(--gold)}
+.safety .lede{font:700 clamp(18px,2vw,22px)/1.4 Cinzel,serif;color:var(--gold2)!important}
+.safety .lede{color:#c9cfb8}
+.safe-list{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 36px}
+.safe-list li{padding:14px 0;border-top:1px solid rgba(217,181,106,.25)}
+.safe-list b{display:block;color:#fff;font-size:17px}
+.safe-list span{color:#c9cfb8;font-size:15.5px}
+/* about + contact */
+.about .photo{aspect-ratio:auto;height:100%;min-height:320px}
+.about .split{align-items:stretch;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
+.contact{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;margin-top:22px}
+.mail{font:800 clamp(17px,2.2vw,21px) "Nunito Sans",sans-serif;overflow-wrap:anywhere;display:block;margin:6px 0 16px}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.btn.line{border-color:var(--line);color:var(--ink);background:transparent}
+.btn.dark{background:light-dark(#18230f,#d9b56a);color:light-dark(#eedba6,#1a1408)}
+.note{font-size:14px;color:var(--soft);margin:12px 0 0;min-height:1.4em}
+.feature{background:radial-gradient(ellipse at 30% 40%,rgba(150,90,220,.22),transparent 60%),var(--forest2);color:#ece9da}
+.feature .wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.feature .photo{aspect-ratio:16/9;box-shadow:0 0 0 1px rgba(217,181,106,.3),0 20px 50px rgba(0,0,0,.45)}
+.feature .kicker{font:800 13px "Nunito Sans",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#c9a6ff;margin-bottom:10px}
+.feature h2{color:var(--gold)}
+.feature p{color:#c9cfb8}
+@media(max-width:900px){.feature .wrap{grid-template-columns:minmax(0,1fr)}}
+.closing{background:var(--forest2);border-top:1px solid rgba(217,181,106,.25)}
+.closing img{width:100%;max-width:1600px;margin:0 auto;height:auto}
+.foot .tag{font:700 15px Cinzel,serif;color:var(--gold);letter-spacing:.04em}
+.foot{background:var(--forest2);color:#b3bfa9;font-size:14px;padding:28px max(5vw,16px);border-top:1px solid rgba(217,181,106,.25)}
+.foot .wrap{display:flex;gap:12px 24px;flex-wrap:wrap;justify-content:space-between}
+.foot a{color:var(--gold2)}
+@media(max-width:900px){.paths{grid-template-columns:repeat(3,minmax(0,1fr))}.tile{aspect-ratio:4/3}.pillars ul{grid-template-columns:repeat(2,minmax(0,1fr))}.split,.about .split{grid-template-columns:minmax(0,1fr)}.photo{aspect-ratio:16/9}.about .photo{min-height:0;aspect-ratio:16/9}}
+@media(max-width:600px){
+  .links{width:100%;overflow-x:auto;flex-wrap:nowrap}.links a{flex:none}
+  .hero{display:block;min-height:0}
+  .hero-img{position:relative;height:340px;object-position:70% 18%;animation:none}
+  .hero::after{inset:0 0 auto;height:340px;background:linear-gradient(0deg,#10170a 0%,rgba(16,23,10,.4) 30%,rgba(16,23,10,0) 55%)}
+  .hero-text{margin-top:-70px;padding-top:0;padding-bottom:40px}
+  .paths{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.tile{flex:none;width:44%;scroll-snap-align:start}
+  .steps,.facts,.safe-list{grid-template-columns:minmax(0,1fr)}.search{margin-left:0;width:100%}}
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="The Hypnosis Jungle, home">
+      <img src="img/emblem.png" alt="" width="38" height="38">
+      <span class="goldtext">The Hypnosis Jungle</span>
+    </a>
+    <div class="links">
+      <a href="#library">Library</a><a href="#start">New here?</a><a href="#safety">Safety</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <img class="hero-img" src="img/hero.jpg" alt="A man and a woman in jungle attire standing together in a sunlit rainforest beside a waterfall" fetchpriority="high">
+  <div class="hero-text">
+    <img class="hero-emblem" src="img/emblem.png" alt="" width="132" height="132">
+    <h1><span class="t-the">The</span><span class="t-hyp goldtext">HYPNOSIS</span><span class="t-jun"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21C3 11 9 4 21 3c0 11-7 18-18 18zM3 21 13 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>JUNGLE</span></h1>
+    <p class="motto">YOUR ANCIENT CORE. YOUR WILD HEART. YOUR FREEDOM.</p>
+    <p>Guided trances for relaxation, imagination and self-discovery. Safe, playful, and always SFW.</p>
+    <div class="cta">
+      <a class="btn gold" id="sub" href="https://www.youtube.com/@TheHypnosisJungle">Listen on YouTube</a>
+      <a class="btn ghost" href="#start">New to hypnosis? Start here</a>
+    </div>
+  </div>
+</header>
+
+<section class="pillars" aria-label="Our promises">
+  <ul>
+    <li><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14"/><path d="M16 15a1 1 0 0 1 1 1a2 2 0 0 1-2 2a3 3 0 0 1-3-3a4 4 0 0 1 4-4a5 5 0 0 1 5 5a6 6 0 0 1-6 6a7 7 0 0 1-7-7"/></svg>SFW &amp; ethical hypnosis</li>
+    <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 27C5 14 13 5 27 5c0 14-9 22-22 22zM5 27 18 14"/></svg>Reversible triggers only</li>
+    <li><svg viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="21" rx="6" ry="5"/><circle cx="8" cy="13" r="2.5"/><circle cx="13" cy="8" r="2.5"/><circle cx="19" cy="8" r="2.5"/><circle cx="24" cy="13" r="2.5"/></svg>Consent always</li>
+    <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 27S4 20 4 11.5A6 6 0 0 1 16 9a6 6 0 0 1 12 2.5C28 20 16 27 16 27z"/></svg>You are in control</li>
+  </ul>
+</section>
+
+<section class="band feature" id="featured" aria-labelledby="ft">
+  <div class="wrap">
+    <div class="photo"><img src="img/featured.jpg" alt="A man and a woman with spiral eyes shuffling like zombies through the jungle in front of a glowing purple spiral" loading="lazy"></div>
+    <div>
+      <p class="kicker">Featured trance</p>
+      <h2 id="ft"></h2>
+      <p id="fd"></p>
+      <p>Spiral eyes, arms out, mind gone quiet. And as always, you can open your eyes and stop whenever you like.</p>
+      <div class="cta"><a class="btn gold" id="fw" href="#" target="_blank" rel="noopener">Watch on YouTube</a><a class="btn ghost" href="#library">Browse the library</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="library">
+  <div class="wrap">
+    <h2>The library</h2>
+    <p class="lede"><b>Relax · Let go · Imagine · Explore.</b> Guided, interactive trances from The Jungle, all free on YouTube. Choose a path, or start with the beginner files.</p>
+    <div class="paths" id="paths" role="group" aria-label="Choose a path"></div>
+    <div class="tools">
+      <button class="chip" id="all" type="button" aria-pressed="true">All files</button>
+      <input class="search" id="q" type="search" placeholder="Search the library" aria-label="Search the library">
+    </div>
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty">Nothing matches that yet. Try another word or path.</p>
+  </div>
+</section>
+
+<section class="band guide" id="start">
+  <div class="wrap split">
+    <div class="photo"><img src="img/temple.jpg" alt="A moss-covered jungle temple with a glowing golden doorway" loading="lazy"></div>
+    <div>
+      <h2>New to hypnosis? Start here.</h2>
+      <p class="lede">Recreational hypnosis is focused attention plus imagination. You follow a voice, let your body relax, and play along with suggestions you choose to accept.</p>
+      <ol class="steps">
+        <li><h3>Take the tests</h3><p>Begin with <b>Suggestibility Tests</b>. It shows how your mind responds before you try a full trance.</p></li>
+        <li><h3>Find a safe spot</h3><p>Sit or lie down somewhere comfortable, with headphones and time to spare. Never while driving.</p></li>
+        <li><h3>Stay in charge</h3><p>You can open your eyes and end a trance at any moment. If something needs you, you'll respond as normal.</p></li>
+        <li><h3>Come back up</h3><p>On this channel a count from 1 to 5 always means waking up. You'll finish alert, clear and refreshed.</p></li>
+      </ol>
+    </div>
+  </div>
+  <div class="wrap facts">
+    <div><h3>It isn't mind control</h3><p>You hear everything and you keep your values. A suggestion you don't want simply doesn't take.</p></div>
+    <div><h3>Everyone responds differently</h3><p>Some people feel effects right away; others build up over several sessions. Both are normal, and practice helps.</p></div>
+  </div>
+</section>
+
+<section class="band safety" id="safety">
+  <div class="wrap">
+    <h2>Safety and consent</h2>
+    <p class="lede">You're safe. You're in control. You can always come back.</p>
+    <ul class="safe-list">
+      <li><b>Safe for work, non-erotic</b><span>Playful, imaginative, and never sexual.</span></li>
+      <li><b>Voluntary and ethical</b><span>Every suggestion is an invitation. You stay in control throughout.</span></li>
+      <li><b>Never while driving</b><span>Don't listen while driving, operating machinery, or doing anything that needs your full attention.</span></li>
+      <li><b>Check with a professional first</b><span>If you have a history of severe mental illness or epilepsy, speak with a qualified professional before listening.</span></li>
+      <li><b>Entertainment, not treatment</b><span>These files are for relaxation and fun. They aren't a substitute for therapy or medical care.</span></li>
+      <li><b>Reversible triggers only</b><span>Every trigger can be switched off. It only works when you want it to, and you can decide it no longer applies at any time.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band about" id="about">
+  <div class="wrap split">
+    <div class="photo"><img src="img/walk.jpg" alt="Two figures walking hand in hand along a jungle path toward a temple with a glowing spiral door" loading="lazy"></div>
+    <div>
+      <h2>About the jungle</h2>
+      <p>Your guide is <b>The Jungle</b>, the voice and character behind every file on this channel. The Jungle invites you into a warm, welcoming jungle of your own imagination, and walks you through it one trance at a time.</p>
+      <p>Some files help you unwind or feel more confident. Others let you play: lose a memory, freeze like a statue, become a gorilla or a puppet, or let your mind go blank and obedient for a while, always safely and always by choice.</p>
+      <p>Every script is written and recorded here, and revised for pacing and flow before it's recorded. Comments on the videos help decide where The Jungle goes next.</p>
+      <div class="contact" id="contact">
+        <h3>Get in touch</h3>
+        <p class="lede" style="margin:8px 0 0">Ideas for a new file, feedback on one you tried, or questions about hypnosis:</p>
+        <a class="mail" href="mailto:thehypnosisjungle@gmail.com">thehypnosisjungle@gmail.com</a>
+        <div class="row">
+          <button class="btn dark" id="copy" type="button">Copy email</button>
+          <a class="btn line" id="sub2" href="https://www.youtube.com/@TheHypnosisJungle">YouTube channel</a>
+        </div>
+        <p class="note" id="copied" aria-live="polite"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="closing" aria-label="Step into the jungle">
+  <img src="img/banner-closing.jpg" loading="lazy" width="1983" height="793" alt="The Hypnosis Jungle banner: a woman meditating by a jungle waterfall, a monkey on a vine and a toucan. Relax, let go, imagine, explore. Guided trances for relaxation, imagination and self-discovery. Step into the jungle. Discover your wild heart.">
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <span class="tag">Step into the jungle. Discover your wild heart.</span>
+    <span>© <span id="yr">2026</span> The Hypnosis Jungle</span>
+    <span>For relaxation and entertainment. Not therapy. <a href="#safety">Safety notes</a></span>
+  </div>
+</footer>
+
+<script>
+{
+  // ---- Edit these to update the site ----
+  // Your channel link.
+  const CHANNEL = 'https://www.youtube.com/@TheHypnosisJungle';
+  // One entry per file. status 'live' shows a Watch button; 'soon' shows "Coming soon".
+  // url: paste the video's own link to replace the channel search, e.g. https://youtu.be/XXXXXXXXXXX
+  const L = (t, s, tags, d, url) => ({t, s, tags, d, url: url || '', status: 'live'});
+  const FILES = [
+    L('Suggestibility Tests', 'Start here', ['start'],
+      'A gentle, guided tour of classic suggestibility tests: magnetic fingers, the balloon and dictionary arms, and a hand lock. Then a plain-spoken debrief on what each one shows about your imagination.'),
+    L('You’re Already Hypnotized, I’ll Prove It', 'Start here', ['start'],
+      'Think you’re not hypnotized? The Jungle sets out to prove otherwise, one demonstration at a time.'),
+    L('The Vine Swing', 'Relaxation', ['calm'],
+      'A jungle hypnosis adventure for freedom and deep relaxation. Swing out on the vines and let the day fall away.'),
+    L('Jungle Wardrobe, Finding Freedom in Primal Attire', 'Relaxation', ['calm', 'change'],
+      'Stress-relief hypnosis. Shed the layers of the day and come away enjoying simple, comfortable jungle-style clothing at home, when it’s safe and right to.'),
+    L('Hypnosis for Confidence', 'Wellbeing', ['calm'],
+      'A trance for building confidence, guided by The Jungle.'),
+    L('Have You Seen This Video Before?', 'Experiences', ['play'],
+      'A memory-play trance experience. Are you sure this is your first time watching?'),
+    L('The Tickling Vines', 'Experiences', ['play'],
+      'A hypnotic sensory experience. The jungle’s vines bring light, playful sensations.'),
+    L('The Jungle’s Stage Hypnosis Show', 'Experiences', ['play'],
+      'An interactive trance experience. Step into a stage hypnosis show with the jungle as your audience.'),
+    L('Hypnotized by the Jungle’s Spiral', 'Experiences', ['play'],
+      'Watch the jungle’s spiral and let it draw you down into trance.'),
+    L('Freeze – A Statue of the Jungle', 'Experiences · Extra deep', ['play'],
+      'Extra-deep hypnosis. Settle into perfect stillness and become a statue of the jungle.'),
+    L('Gorilla Transformation', 'Transformation', ['change'],
+      'Leave being human behind for a while and become a gorilla of the jungle.'),
+    L('Monkey Transformation Hypnosis', 'Transformation', ['change'],
+      'Let go of being human for a while and become a playful jungle monkey.'),
+    L('The Jungle’s Puppet, A Happy Toy', 'Transformation', ['change', 'mind'],
+      'A hypnosis transformation. Become the jungle’s puppet, a happy toy that moves when the strings move.'),
+    L('Jungle Maid REDUX', 'Transformation', ['change', 'mind'],
+      'A reworked version of the Jungle Maid transformation.'),
+    L('The Jungle Mist: From Mindful to Mindless and Blank', 'Mindless & obedient', ['mind'],
+      'Let the mist roll in and carry you from mindful to mindless and blank.'),
+    L('Zombie Time', 'Mindless & obedient', ['mind', 'change'],
+      'Let your thoughts go quiet and shuffle through the jungle as a mindless, obedient zombie.'),
+    L('The Obedience Flower REDUX', 'Mindless & obedient', ['mind'],
+      'A reworked version of The Obedience Flower, a trance of playful obedience.'),
+    L('Ready to Obey? – Deeper Surrender to the Jungle', 'Mindless & obedient', ['mind'],
+      'Go deeper and surrender to the jungle in a trance of playful obedience.'),
+    L('Eyes of Love', 'Couples · The Lovers’ Path, File 1', ['couples'],
+      'A shared trance for two. Settle in together, then spend seven quiet minutes looking into each other’s eyes, and see each other fresh.')
+  ];
+  // The file shown in the Featured trance section (must match a title above).
+  const FEATURED = 'Zombie Time';
+  // Path tiles above the library: filter key, label, short line, picture.
+  const PATHS = [
+    ['start','Start here','For first-timers','img/tile-start.jpg'],
+    ['calm','Relaxation','Unwind and recharge','img/tile-relax.jpg'],
+    ['play','Experiences','Spirals, statues, shows','img/tile-play.jpg'],
+    ['change','Transformation','Become something new','img/tile-change.jpg'],
+    ['mind','Mindless & obedient','Let thought go quiet','img/tile-mind.jpg'],
+    ['couples','Couples','Trances for two','img/tile-couples.jpg']
+  ];
+  // ---------------------------------------
+
+  const esc = v => String(v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const search = t => CHANNEL + '/search?query=' + encodeURIComponent(t);
+  const grid = document.getElementById('grid'), empty = document.getElementById('empty'), q = document.getElementById('q');
+  const paths = document.getElementById('paths'), allBtn = document.getElementById('all');
+  let filter = 'all';
+
+  paths.innerHTML = PATHS.map(([k, l, sub, img]) => `<button class="tile" type="button" data-f="${k}" aria-pressed="false"><img src="${img}" alt="" loading="lazy"><span>${l}<small>${sub}</small></span></button>`).join('');
+
+  const render = () => {
+    const term = q.value.trim().toLowerCase();
+    const list = FILES.filter(f => (filter === 'all' || f.tags.includes(filter)) && (!term || (f.t + ' ' + f.d + ' ' + f.s).toLowerCase().includes(term)));
+    grid.innerHTML = list.map(f => `<article class="card">
+      <span class="meta">${esc(f.s)}</span>
+      <h3>${esc(f.t)}</h3>
+      <p>${esc(f.d)}</p>
+      <footer>${f.status === 'live'
+        ? `<a class="watch" href="${esc(f.url || search(f.t))}" target="_blank" rel="noopener">Watch on YouTube</a>`
+        : `<span class="soon">Coming soon</span>`}${f.len ? `<span class="len">${esc(f.len)}</span>` : ''}</footer>
+    </article>`).join('');
+    empty.style.display = list.length ? 'none' : 'block';
+    paths.querySelectorAll('.tile').forEach(t => t.setAttribute('aria-pressed', t.dataset.f === filter));
+    allBtn.setAttribute('aria-pressed', filter === 'all');
+  };
+
+  paths.addEventListener('click', e => {
+    const b = e.target.closest('.tile'); if (!b) return;
+    filter = filter === b.dataset.f ? 'all' : b.dataset.f;
+    render();
+  });
+  allBtn.addEventListener('click', () => { filter = 'all'; render(); });
+  q.addEventListener('input', render);
+
+  for (const id of ['sub', 'sub2']) { const a = document.getElementById(id); a.href = CHANNEL; a.target = '_blank'; a.rel = 'noopener'; }
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  const note = document.getElementById('copied');
+  document.getElementById('copy').addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText('thehypnosisjungle@gmail.com'); note.textContent = 'Email address copied.'; }
+    catch (e) { note.textContent = 'Copy didn’t work here. Select the address above instead.'; }
+  });
+
+  const feat = FILES.find(f => f.t === FEATURED) || FILES[0];
+  document.getElementById('ft').textContent = feat.t;
+  document.getElementById('fd').textContent = feat.d;
+  document.getElementById('fw').href = feat.url || search(feat.t);
+
+  render();
+}
+</script>
+</body>
+</html>
