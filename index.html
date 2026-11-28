@@ -137,6 +137,14 @@ a{color:var(--goldink)}
 .feature h2{color:var(--gold)}
 .feature p{color:#c9cfb8}
 @media(max-width:900px){.feature .wrap{grid-template-columns:minmax(0,1fr)}}
+.faq{display:grid;gap:10px;margin-top:22px;max-width:860px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:14px}
+.faq summary{cursor:pointer;list-style:none;padding:16px 52px 16px 20px;font:700 17px/1.35 "Nunito Sans",sans-serif;position:relative;min-height:44px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font:700 24px/1 "Nunito Sans",sans-serif;color:var(--goldink)}
+.faq details[open] summary::after{content:"\2212"}
+.faq summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:14px}
+.faq details p{padding:0 20px 18px;margin:0;color:var(--soft)}
 .closing{background:var(--forest2);border-top:1px solid rgba(217,181,106,.25)}
 .closing img{width:100%;max-width:1600px;margin:0 auto;height:auto}
 .foot .tag{font:700 15px Cinzel,serif;color:var(--gold);letter-spacing:.04em}
@@ -153,6 +161,102 @@ a{color:var(--goldink)}
   .paths{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.tile{flex:none;width:44%;scroll-snap-align:start}
   .steps,.facts,.safe-list{grid-template-columns:minmax(0,1fr)}.search{margin-left:0;width:100%}}
 </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "What is recreational hypnosis?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Hypnosis used for relaxation, fun and imaginative experiences rather than for therapy. You focus your attention on a voice, relax, and use your imagination to respond to suggestions you choose to accept."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is hypnosis safe?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "For most people, listening to a hypnosis recording is a calm, relaxing experience. Don't listen while driving, operating machinery, or doing anything that needs your full attention. If you have a history of severe mental illness or epilepsy, speak with a qualified professional before listening. These files are for entertainment and relaxation, not therapy."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can hypnosis make me do something against my will?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. You hear everything, and you keep your values and your judgment. A suggestion you don't want simply doesn't take, and you can open your eyes and stop at any moment."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What does being hypnotized feel like?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Usually like deep relaxation or being absorbed in a good book or film. Many people stay aware the whole time, and it often doesn't feel as different as they expect. Some notice heaviness, lightness, or time passing faster or slower."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What if I don't feel anything?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "That's common, especially at first. People respond differently, and responsiveness usually grows with practice. Start with Suggestibility Tests, listen when you're relaxed but not too tired, and give it a few sessions."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I get stuck in a trance?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Every file ends with a wake-up count, and on this channel counting up always means waking up. Even if a recording stopped halfway, you would simply open your eyes on your own or drift into ordinary sleep and wake up normally."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is a trigger, and can I remove one?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "A trigger is a word or gesture linked to a response during trance, such as dropping back into relaxation on a cue. Every trigger on this channel is reversible. It only works when you want it to, and you can decide at any time that it no longer applies."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Are the files sexual?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Everything on The Hypnosis Jungle is safe for work and non-erotic. The themes are playful and imaginative: relaxation, transformation, mindlessness, playful obedience."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Do I need headphones?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "They're recommended because they help you focus and block out noise, but speakers work too. Find a comfortable place where you won't be interrupted."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can couples listen together?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Eyes of Love is written for two people to share. Other files are written for one listener."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How can I suggest an idea for a new file?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Leave a comment on any video or email thehypnosisjungle@gmail.com. Listener ideas and feedback help decide what The Jungle makes next."
+   }
+  }
+ ]
+}
+</script>
 </head>
 <body>
 
@@ -163,7 +267,7 @@ a{color:var(--goldink)}
       <span class="goldtext">The Hypnosis Jungle</span>
     </a>
     <div class="links">
-      <a href="#library">Library</a><a href="#start">New here?</a><a href="#safety">Safety</a><a href="#about">About</a><a href="#contact">Contact</a>
+      <a href="#library">Library</a><a href="#start">New here?</a><a href="#safety">Safety</a><a href="#faq">FAQ</a><a href="#about">About</a><a href="#contact">Contact</a>
     </div>
   </div>
 </nav>
@@ -253,6 +357,26 @@ a{color:var(--goldink)}
   </div>
 </section>
 
+<section class="band" id="faq">
+  <div class="wrap">
+    <h2>Questions and answers</h2>
+    <p class="lede">Common questions about recreational hypnosis and The Hypnosis Jungle.</p>
+    <div class="faq">
+      <details><summary>What is recreational hypnosis?</summary><p>Hypnosis used for relaxation, fun and imaginative experiences rather than for therapy. You focus your attention on a voice, relax, and use your imagination to respond to suggestions you choose to accept.</p></details>
+      <details><summary>Is hypnosis safe?</summary><p>For most people, listening to a hypnosis recording is a calm, relaxing experience. Don&#x27;t listen while driving, operating machinery, or doing anything that needs your full attention. If you have a history of severe mental illness or epilepsy, speak with a qualified professional before listening. These files are for entertainment and relaxation, not therapy.</p></details>
+      <details><summary>Can hypnosis make me do something against my will?</summary><p>No. You hear everything, and you keep your values and your judgment. A suggestion you don&#x27;t want simply doesn&#x27;t take, and you can open your eyes and stop at any moment.</p></details>
+      <details><summary>What does being hypnotized feel like?</summary><p>Usually like deep relaxation or being absorbed in a good book or film. Many people stay aware the whole time, and it often doesn&#x27;t feel as different as they expect. Some notice heaviness, lightness, or time passing faster or slower.</p></details>
+      <details><summary>What if I don&#x27;t feel anything?</summary><p>That&#x27;s common, especially at first. People respond differently, and responsiveness usually grows with practice. Start with Suggestibility Tests, listen when you&#x27;re relaxed but not too tired, and give it a few sessions.</p></details>
+      <details><summary>Can I get stuck in a trance?</summary><p>No. Every file ends with a wake-up count, and on this channel counting up always means waking up. Even if a recording stopped halfway, you would simply open your eyes on your own or drift into ordinary sleep and wake up normally.</p></details>
+      <details><summary>What is a trigger, and can I remove one?</summary><p>A trigger is a word or gesture linked to a response during trance, such as dropping back into relaxation on a cue. Every trigger on this channel is reversible. It only works when you want it to, and you can decide at any time that it no longer applies.</p></details>
+      <details><summary>Are the files sexual?</summary><p>No. Everything on The Hypnosis Jungle is safe for work and non-erotic. The themes are playful and imaginative: relaxation, transformation, mindlessness, playful obedience.</p></details>
+      <details><summary>Do I need headphones?</summary><p>They&#x27;re recommended because they help you focus and block out noise, but speakers work too. Find a comfortable place where you won&#x27;t be interrupted.</p></details>
+      <details><summary>Can couples listen together?</summary><p>Yes. Eyes of Love is written for two people to share. Other files are written for one listener.</p></details>
+      <details><summary>How can I suggest an idea for a new file?</summary><p>Leave a comment on any video or email thehypnosisjungle@gmail.com. Listener ideas and feedback help decide what The Jungle makes next.</p></details>
+    </div>
+  </div>
+</section>
+
 <section class="band about" id="about">
   <div class="wrap split">
     <div class="photo"><img src="img/walk.jpg" alt="Two figures walking hand in hand along a jungle path toward a temple with a glowing spiral door" loading="lazy"></div>
@@ -283,7 +407,7 @@ a{color:var(--goldink)}
   <div class="wrap">
     <span class="tag">Step into the jungle. Discover your wild heart.</span>
     <span>© <span id="yr">2026</span> The Hypnosis Jungle</span>
-    <span>For relaxation and entertainment. Not therapy. <a href="#safety">Safety notes</a></span>
+    <span>For relaxation and entertainment. Not therapy. <a href="#safety">Safety notes</a> · <a href="#faq">FAQ</a></span>
   </div>
 </footer>
 
